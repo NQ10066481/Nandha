@@ -1,5 +1,4 @@
 # Nandha
-My personal repository
 <details>
 <summary>My top known Languages</summary>
 
